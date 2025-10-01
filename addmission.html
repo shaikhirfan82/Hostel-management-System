@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Admission Form</title>
+    <link rel="stylesheet" href="addmission.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hostel Admission Form</h1>
+        <form action="" method="POST">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="course">Course:</label>
+            <input type="text" id="course" name="course" required placeholder="Enter your course name">
+
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" required placeholder="Enter your contact number">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="4" placeholder="Enter your address"></textarea>
+
+            <label for="hostel_type">Preferred Hostel Type:</label>
+            <select id="hostel_type" name="hostel_type" required>
+                <option value="" disabled selected>Select Hostel Type</option>
+                <option value="Single">Single Room</option>
+                <option value="Shared">Shared Room</option>
+            </select>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>
